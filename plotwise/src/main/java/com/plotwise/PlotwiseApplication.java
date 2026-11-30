@@ -7,7 +7,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class PlotwiseApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PlotwiseApplication.class, args);
-	}
 
+		SpringApplication.run(
+				PlotwiseApplication.class, args
+		);
+
+	}
 }
